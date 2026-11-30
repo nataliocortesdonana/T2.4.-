@@ -40,6 +40,7 @@ git config --global user.name "Natalio Cortés"
 git config --global user.email "nataliocortesgonzalez@gmail.com"
 git config --global init.defaultBranch main
 git config --list
+```
 
 * `git --version`: Comprueba si Git está instalado en el sistema y muestra su número de versión.
 * `git config --global user.name`: Configura el nombre de autor con el que se firmarán todos tus commits.
@@ -66,5 +67,5 @@ Al principio me costó un poco diferenciar que guardar un cambio en el editor y 
 
 ## Enlaces
 
-* [Mi perfil de GitHub] https://github.com/nataliocortesdonana
-* [Documentación oficial de Git] https://git-scm.com/doc
+* [Mi perfil de GitHub](https://github.com/nataliocortesdonana)
+* [Documentación oficial de Git](https://git-scm.com/doc)

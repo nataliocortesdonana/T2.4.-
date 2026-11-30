@@ -46,3 +46,25 @@ git config --list
 * `git config --global user.email`: Asocia tu correo electrónico (el mismo de GitHub) a tus cambios locales.
 * `git config --global init.defaultBranch main`: Establece `main` como el nombre por defecto para la rama principal al crear repositorios.
 * `git config --list`: Muestra por pantalla toda la configuración actual de Git para verificar que se ha guardado bien.
+
+## Mi repositorio
+
+![Mi repositorio](img/captura-repo.png)
+
+## Qué me ha costado más
+
+Al principio me costó un poco diferenciar que guardar un cambio en el editor y hacer un commit no significa que ya esté subido a internet, además de acostumbrarme a dejar siempre una línea en blanco en Markdown para que las listas y las tablas no se desconfiguren.
+
+## Lista de comprobación
+
+- [x] Crear la cuenta de GitHub y activar la verificación en dos pasos
+- [x] Configurar mi nombre y correo en Git desde la terminal de Debian
+- [x] Crear el repositorio con README, .gitignore y licencia MIT
+- [x] Subir la captura de pantalla a la carpeta `img/`
+- [ ] Clonar el repositorio en Debian usando VS Code
+- [ ] Trabajar con ramas y resolver un conflicto
+
+## Enlaces
+
+* [Mi perfil de GitHub](https://github.com/nataliocortesdonana)
+* [Documentación oficial de Git](https://git-scm.com/doc)

@@ -1,6 +1,6 @@
 # Practica-GitHub
 
-**Natalio Cortés**
+**Natalio Cortés González**
 
 ## Qué es Git y qué es GitHub
 
@@ -22,3 +22,21 @@ La diferencia principal es que Git trabaja de forma local dentro de tu equipo, m
 | **Rama (branch)** | Una línea de desarrollo paralela que permite probar cosas nuevas sin estropear la versión principal (`main`). |
 | **Merge** | La acción de unir los cambios realizados en una rama dentro de otra. |
 | **.gitignore** | Un archivo de texto donde indicas qué ficheros o carpetas no quieres que Git rastree ni suba nunca. |
+
+## El ciclo de trabajo
+
+1. Modificas o creas los archivos del proyecto en tu editor.
+2. Seleccionas los cambios que quieres incluir en la siguiente versión (hacer *stage*).
+3. Guardas esa versión en el historial de tu ordenador con un mensaje claro (hacer *commit*).
+4. Subes los cambios guardados a la nube para que estén en GitHub (hacer *push*).
+
+> Guardar un cambio con commit solo lo deja registrado en tu equipo; hasta que no haces push, el proyecto en GitHub sigue sin actualizarse.
+
+## Comandos que he usado
+
+```bash
+git --version
+git config --global user.name "Natalio Cortés"
+git config --global user.email "nataliocortesgonzalez@gmail.com"
+git config --global init.defaultBranch main
+git config --list

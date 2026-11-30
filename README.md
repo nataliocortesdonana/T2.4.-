@@ -40,3 +40,9 @@ git config --global user.name "Natalio Cortés"
 git config --global user.email "nataliocortesgonzalez@gmail.com"
 git config --global init.defaultBranch main
 git config --list
+
+* `git --version`: Comprueba si Git está instalado en el sistema y muestra su número de versión.
+* `git config --global user.name`: Configura el nombre de autor con el que se firmarán todos tus commits.
+* `git config --global user.email`: Asocia tu correo electrónico (el mismo de GitHub) a tus cambios locales.
+* `git config --global init.defaultBranch main`: Establece `main` como el nombre por defecto para la rama principal al crear repositorios.
+* `git config --list`: Muestra por pantalla toda la configuración actual de Git para verificar que se ha guardado bien.

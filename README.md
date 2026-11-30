@@ -66,5 +66,5 @@ Al principio me costó un poco diferenciar que guardar un cambio en el editor y 
 
 ## Enlaces
 
-* [Mi perfil de GitHub](https://github.com/nataliocortesdonana)
-* [Documentación oficial de Git](https://git-scm.com/doc)
+* [Mi perfil de GitHub] https://github.com/nataliocortesdonana
+* [Documentación oficial de Git] https://git-scm.com/doc
